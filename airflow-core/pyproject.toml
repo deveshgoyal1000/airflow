@@ -23,7 +23,7 @@ requires = [
     "packaging==24.2",
     "pathspec==0.12.1",
     "pluggy==1.5.0",
-    "smmap==5.0.2",
+    "smmap==5.0.3",
     "tomli==2.2.1; python_version < '3.11'",
     "trove-classifiers==2025.3.19.19",
 ]
